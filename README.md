@@ -9,7 +9,6 @@ The main goal of this project is to demonstrate front-end development skills by 
 
 The project does not rely on any backend or external APIs. All calculations are handled directly in the browser.
 
-
 ## Features
 
 * Convert temperatures between **Celsius, Fahrenheit, and Kelvin**
